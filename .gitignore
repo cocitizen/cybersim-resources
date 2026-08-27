@@ -1,0 +1,17 @@
+# OS metadata
+.DS_Store
+.AppleDouble
+._*
+Thumbs.db
+
+# Editor and temporary state
+.vscode/
+.idea/
+.claude/
+.tmp/
+*.swp
+*.swo
+
+# Office and Adobe working locks
+~$*
+*.idlk
