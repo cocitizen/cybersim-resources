@@ -8,7 +8,12 @@ The goal is simple: keep one clear current version of each resource, keep editab
 
 ## What’s in here
 
-Materials are organized by scenario.
+The tracked materials currently live under `DEPRECATED_cybersim_for_csos/`.
+The `scenarios/` directory contains a README template; no printable packet has
+yet been promoted into the `current/` layout described below. Review archived
+source/PDF pairs before choosing materials for a new session.
+
+The following is the intended organization for reviewed scenario materials.
 
 Each scenario may include:
 
@@ -142,6 +147,6 @@ Use `_archive/` sparingly for retired materials that should not be used for curr
 
 GitHub Releases are optional and should be used only when we need to freeze the exact files used for a specific event, workshop, pilot, translation milestone, or public release.
 
-For everyday work, the current printable files live in each scenario’s `current/` folder.
+Use a scenario’s `current/` folder for everyday printing once a reviewed packet is available.
 
 See [RELEASES.md](RELEASES.md) for the release workflow.
