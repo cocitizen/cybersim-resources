@@ -4,6 +4,8 @@ This repository owns current facilitation materials, their editable sources, and
 
 CyberSim-UI is the default home for system-wide and ambiguously owned project knowledge. In a unified checkout, start with `../CyberSim-UI/AGENTS.md`. System decisions and planned work live in `../CyberSim-UI/docs/decisions.md` and `../CyberSim-UI/docs/cybersim-backlog.md`. If only this repository is available, use the corresponding files in the `cocitizen/CyberSim-UI` repository.
 
+This repository holds public, reusable knowledge: what another organization would need to understand, deploy and operate CyberSim (CyberSim-UI decision D-005). Working plans and records specific to one deployment are kept outside the public repositories; if your workspace includes them, follow their own instructions.
+
 Resource-specific workflow remains authoritative here. Begin with `README.md`; use `RELEASES.md` only when freezing a resource packet for a specific event or milestone.
 
 ## Working conventions
